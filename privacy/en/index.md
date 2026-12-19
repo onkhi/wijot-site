@@ -1,7 +1,7 @@
 # wijot Privacy Policy
 
 Effective date: March 15, 2026
-Last updated: April 15, 2026
+Last updated: December 19, 2026
 
 ## 1. Scope
 
@@ -23,6 +23,10 @@ Billing, payment methods, and other payment details are handled by Apple.
 
 If you contact support by email or through the in-app contact form, we may receive the information you choose to provide, such as your reply email address, message content, app version, iOS version, device model, plan name, steps to reproduce, and any files you send by email. You may write your message in any language.
 
+### 2.4 Retrieving sale information
+
+In supported versions of the app, wijot may retrieve a public configuration file while the purchase screen is open to display Premium sale information. This request does not include memo content, Apple Account information, purchase history, or app-specific user identifiers.
+
 ## 3. Purposes of use
 
 We use the information above for the following purposes.
@@ -32,6 +36,7 @@ We use the information above for the following purposes.
 - To reflect purchase status, restore purchases, and show plan status
 - To respond to support inquiries
 - To investigate issues and improve support quality
+- To display Premium sale information
 
 ## 4. Third-party services
 
@@ -50,10 +55,16 @@ The handling of this information may also be subject to Google's service terms a
 At this time, the current implementation does not include custom analytics SDKs or advertising SDKs.  
 If this changes in the future, this policy will be updated.
 
+### 4.4 Cloudflare
+
+We use Cloudflare Workers to deliver the sale configuration file. Cloudflare may process and record connection information, such as IP addresses, for delivery, security, and service operations. This information may be processed in the United States, Europe, or other locations. For details, see the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/).
+
 ## 5. External transmission and storage
 
 At this time, the current implementation does not include a custom feature that syncs or uploads memo content to servers operated by us.  
 However, if you use the in-app contact form, inquiry information may be transmitted and stored through Google Forms and a linked spreadsheet. Information may also be processed through email or other support channels you use, or through Apple's purchase infrastructure when applicable.
+
+See section 4.4, Cloudflare, for information about the processing of connection information when retrieving sale information.
 
 ## 6. Your choices
 

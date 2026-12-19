@@ -1,7 +1,7 @@
 # Politique de confidentialité de wijot
 
 Date d’entrée en vigueur : 15 mars 2026
-Dernière mise à jour : 15 avril 2026
+Dernière mise à jour : 19 décembre 2026
 
 ## 1. Champ d’application
 
@@ -23,6 +23,10 @@ La facturation, les moyens de paiement et les autres informations de paiement so
 
 Si vous contactez l’assistance par e-mail ou via le formulaire de contact dans l’app, nous pouvons recevoir les informations que vous choisissez de fournir, telles que votre adresse e-mail de réponse, le contenu du message, la version de l’app, la version d’iOS, le modèle de l’appareil, le nom du plan, les étapes de reproduction et tout fichier que vous envoyez par e-mail. Vous pouvez écrire votre message dans n’importe quelle langue.
 
+### 2.4 Récupération des informations sur les offres
+
+Dans les versions compatibles, wijot peut récupérer un fichier de configuration public lorsque l’écran d’achat est ouvert afin d’afficher les offres Premium. Cette requête ne contient ni le contenu de vos notes, ni les informations de votre compte Apple, ni votre historique d’achats, ni d’identifiants d’utilisateur propres à l’app.
+
 ## 3. Finalités d’utilisation
 
 Nous utilisons les informations ci-dessus aux fins suivantes.
@@ -32,6 +36,7 @@ Nous utilisons les informations ci-dessus aux fins suivantes.
 - Refléter l’état des achats, restaurer les achats et afficher l’état du plan
 - Répondre aux demandes d’assistance
 - Examiner les problèmes et améliorer la qualité de l’assistance
+- Afficher les informations sur les offres Premium
 
 ## 4. Services tiers
 
@@ -50,10 +55,16 @@ Le traitement de ces informations peut également être soumis aux conditions de
 À ce jour, l’implémentation actuelle n’inclut pas de SDK d’analyse personnalisés ni de SDK publicitaires.  
 Si cela venait à changer, cette politique serait mise à jour.
 
+### 4.4 Cloudflare
+
+Nous utilisons Cloudflare Workers pour distribuer le fichier de configuration des offres. Cloudflare peut traiter et enregistrer des données de connexion, telles que les adresses IP, pour la distribution, la sécurité et le fonctionnement du service. Ces données peuvent être traitées aux États-Unis, en Europe ou dans d’autres régions. Pour en savoir plus, consultez la [politique de confidentialité de Cloudflare](https://www.cloudflare.com/privacypolicy/).
+
 ## 5. Transmission externe et stockage
 
 À ce jour, l’implémentation actuelle n’inclut pas de fonctionnalité propre permettant de synchroniser ou de téléverser le contenu des notes vers des serveurs que nous exploitons.  
 Toutefois, si vous utilisez le formulaire de contact dans l’app, les informations liées à votre demande peuvent être transmises et stockées via Google Forms et une feuille de calcul liée. Certaines informations peuvent également être traitées par e-mail ou via d’autres canaux d’assistance que vous utilisez, ainsi que via l’infrastructure d’achat d’Apple lorsque cela s’applique.
+
+Consultez la section 4.4, Cloudflare, pour en savoir plus sur le traitement des données de connexion lors de la récupération des informations sur les offres.
 
 ## 6. Vos choix
 

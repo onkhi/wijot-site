@@ -1,7 +1,7 @@
 # Política de privacidade do wijot
 
 Data de vigência: 15 de março de 2026
-Última atualização: 15 de abril de 2026
+Última atualização: 19 de dezembro de 2026
 
 ## 1. Escopo
 
@@ -23,6 +23,10 @@ Cobrança, métodos de pagamento e outros detalhes de pagamento são tratados pe
 
 Se você entrar em contato com o suporte por e-mail ou pelo formulário de contato dentro do app, podemos receber as informações que você decidir fornecer, como endereço de e-mail para resposta, conteúdo da mensagem, versão do app, versão do iOS, modelo do dispositivo, nome do plano, etapas para reproduzir e quaisquer arquivos enviados por e-mail. Você pode escrever sua mensagem em qualquer idioma.
 
+### 2.4 Obtenção de informações sobre ofertas
+
+Nas versões compatíveis do app, o wijot pode obter um arquivo público de configuração enquanto a tela de compra estiver aberta para exibir informações sobre ofertas do Premium. Essa solicitação não inclui o conteúdo das notas, dados da conta Apple, histórico de compras nem identificadores de usuário próprios do app.
+
 ## 3. Finalidades de uso
 
 Usamos as informações acima para as seguintes finalidades.
@@ -32,6 +36,7 @@ Usamos as informações acima para as seguintes finalidades.
 - Refletir o status de compra, restaurar compras e mostrar o status do plano
 - Responder a solicitações de suporte
 - Investigar problemas e melhorar a qualidade do suporte
+- Exibir informações sobre ofertas do Premium
 
 ## 4. Serviços de terceiros
 
@@ -50,10 +55,16 @@ O tratamento dessas informações também pode estar sujeito aos termos de servi
 No momento, a implementação atual não inclui SDKs personalizados de análise nem SDKs de publicidade.  
 Se isso mudar no futuro, esta política será atualizada.
 
+### 4.4 Cloudflare
+
+Usamos o Cloudflare Workers para distribuir o arquivo de configuração das ofertas. A Cloudflare pode processar e registrar dados de conexão, como endereços IP, para a distribuição, a segurança e a operação do serviço. Esses dados podem ser processados nos Estados Unidos, na Europa ou em outras regiões. Consulte a [política de privacidade da Cloudflare](https://www.cloudflare.com/privacypolicy/) para mais informações.
+
 ## 5. Transmissão externa e armazenamento
 
 No momento, a implementação atual não inclui um recurso próprio que sincronize ou envie o conteúdo das notas para servidores operados por nós.  
 No entanto, se você usar o formulário de contato dentro do app, as informações da solicitação poderão ser transmitidas e armazenadas pelo Google Forms e por uma planilha vinculada. As informações também podem ser processadas por e-mail ou por outros canais de suporte usados por você, ou pela infraestrutura de compras da Apple quando aplicável.
+
+Consulte a seção 4.4, Cloudflare, para saber mais sobre o processamento dos dados de conexão ao obter informações sobre ofertas.
 
 ## 6. Suas escolhas
 

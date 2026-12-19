@@ -1,7 +1,7 @@
 # Datenschutzerklärung für wijot
 
 Gültig ab dem 15. März 2026  
-Stand vom 15. April 2026
+Stand vom 19. Dezember 2026
 
 ## 1. Geltungsbereich
 
@@ -21,6 +21,10 @@ wijot verwendet StoreKit, um den Status von Abonnements und Käufen von Dauerliz
 
 Wenn Sie den Support per E-Mail oder über das Kontaktformular in der App kontaktieren, können wir die von Ihnen mitgeteilten Informationen erhalten. Dazu zählen etwa Ihre E-Mail-Adresse für die Antwort, der Inhalt Ihrer Nachricht, die App- und iOS-Version, das Gerätemodell, der Name des Tarifs, Schritte zur Reproduktion des Problems und Dateien, die Sie per E-Mail senden. Sie können Ihre Nachricht in jeder Sprache schreiben.
 
+### 2.4 Abruf von Angebotsinformationen
+
+In unterstützten App-Versionen kann wijot bei geöffneter Kaufansicht eine öffentliche Konfigurationsdatei abrufen, um Premium-Angebote anzuzeigen. Diese Anfrage enthält keine Notizinhalte, Apple-Account-Daten, Kaufhistorien oder app-eigenen Nutzerkennungen.
+
 ## 3. Verwendungszwecke
 
 Wir verwenden die genannten Informationen für folgende Zwecke.
@@ -30,6 +34,7 @@ Wir verwenden die genannten Informationen für folgende Zwecke.
 - Kauf- und Tarifstatus anzeigen und Käufe wiederherstellen
 - Supportanfragen beantworten
 - Fehler untersuchen und den Support verbessern
+- Informationen zu Premium-Angeboten anzeigen
 
 ## 4. Dienste von Drittanbietern
 
@@ -45,9 +50,15 @@ Wenn Sie das Kontaktformular in der App verwenden, kann Ihre Anfrage über Googl
 
 Die aktuelle App-Version enthält keine Analyse- oder Werbe-SDKs. Wenn sich dies ändert, aktualisieren wir diese Datenschutzerklärung.
 
+### 4.4 Cloudflare
+
+Für die Bereitstellung der Angebotskonfiguration nutzen wir Cloudflare Workers. Cloudflare kann Verbindungsdaten wie IP-Adressen für die Auslieferung, Sicherheit und den Betrieb des Dienstes verarbeiten und protokollieren. Diese Daten können in den USA, Europa oder anderen Regionen verarbeitet werden. Weitere Informationen finden Sie in der [Datenschutzerklärung von Cloudflare](https://www.cloudflare.com/privacypolicy/).
+
 ## 5. Externe Übermittlung und Speicherung
 
 Die aktuelle App-Version enthält keine eigene Funktion, die Notizinhalte mit von uns betriebenen Servern synchronisiert oder dorthin hochlädt. Wenn Sie das Kontaktformular in der App verwenden, können die Angaben aus Ihrer Anfrage über Google Forms und eine verknüpfte Tabelle übermittelt und gespeichert werden. Informationen können auch per E-Mail, über andere von Ihnen genutzte Supportkanäle oder gegebenenfalls über die Kaufabwicklung von Apple verarbeitet werden.
+
+Weitere Informationen zur Verarbeitung von Verbindungsdaten beim Abruf von Angebotsinformationen finden Sie in Abschnitt 4.4 Cloudflare.
 
 ## 6. Ihre Möglichkeiten
 
