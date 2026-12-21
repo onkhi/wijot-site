@@ -13,6 +13,8 @@ Official public pages for wijot.
 - [Português (Brasil)](./privacy/pt-br/)
 - [한국어](./privacy/ko/)
 - [Deutsch](./privacy/de/)
+- [Русский](./privacy/ru/)
+- [Türkçe](./privacy/tr/)
 
 ## Support
 - [日本語](./support/ja/)
@@ -25,3 +27,5 @@ Official public pages for wijot.
 - [Português (Brasil)](./support/pt-br/)
 - [한국어](./support/ko/)
 - [Deutsch](./support/de/)
+- [Русский](./support/ru/)
+- [Türkçe](./support/tr/)
