@@ -25,7 +25,7 @@ Si vous contactez l’assistance par e-mail ou via le formulaire de contact dans
 
 ### 2.4 Récupération des informations sur les offres
 
-Dans les versions compatibles, wijot peut récupérer un fichier de configuration public lorsque l’écran d’achat est ouvert afin d’afficher les offres Premium. Cette requête ne contient ni le contenu de vos notes, ni les informations de votre compte Apple, ni votre historique d’achats, ni d’identifiants d’utilisateur propres à l’app.
+Dans les versions compatibles, wijot peut récupérer un fichier de configuration public lorsque les utilisateurs de la version gratuite ouvrent ou retrouvent l’app, ou lorsque l’écran d’achat est ouvert, afin d’afficher les offres Premium. Cette requête ne contient ni le contenu de vos notes, ni les informations de votre compte Apple, ni votre historique d’achats, ni d’identifiants d’utilisateur propres à l’app. Pour éviter de répéter une même annonce, l’app enregistre sur l’appareil l’identifiant de la campagne déjà affichée. Cet enregistrement n’est pas transmis.
 
 ## 3. Finalités d’utilisation
 

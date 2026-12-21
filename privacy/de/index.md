@@ -23,7 +23,7 @@ Wenn Sie den Support per E-Mail oder über das Kontaktformular in der App kontak
 
 ### 2.4 Abruf von Angebotsinformationen
 
-In unterstützten App-Versionen kann wijot bei geöffneter Kaufansicht eine öffentliche Konfigurationsdatei abrufen, um Premium-Angebote anzuzeigen. Diese Anfrage enthält keine Notizinhalte, Apple-Account-Daten, Kaufhistorien oder app-eigenen Nutzerkennungen.
+In unterstützten App-Versionen kann wijot, wenn Nutzer der kostenlosen Version die App öffnen oder erneut aufrufen oder wenn die Kaufansicht geöffnet ist, eine öffentliche Konfigurationsdatei abrufen, um Premium-Angebote anzuzeigen. Diese Anfrage enthält keine Notizinhalte, Apple-Account-Daten, Kaufhistorien oder app-eigenen Nutzerkennungen. Damit dieselbe Angebotsmitteilung nicht wiederholt angezeigt wird, speichert die App die ID der bereits angezeigten Aktion lokal auf dem Gerät. Dieser Eintrag wird nicht übertragen.
 
 ## 3. Verwendungszwecke
 

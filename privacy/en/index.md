@@ -25,7 +25,7 @@ If you contact support by email or through the in-app contact form, we may recei
 
 ### 2.4 Retrieving sale information
 
-In supported versions of the app, wijot may retrieve a public configuration file while the purchase screen is open to display Premium sale information. This request does not include memo content, Apple Account information, purchase history, or app-specific user identifiers.
+In supported versions of the app, wijot may retrieve a public configuration file when free-version users open or return to the app, or while the purchase screen is open, to display Premium sale information. This request does not include memo content, Apple Account information, purchase history, or app-specific user identifiers. To avoid repeating the same sale announcement, the app saves the announced campaign ID on the device. This record is not transmitted.
 
 ## 3. Purposes of use
 

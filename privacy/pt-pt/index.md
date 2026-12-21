@@ -25,7 +25,7 @@ Se contactares o suporte por e-mail ou através do formulário de contacto na ap
 
 ### 2.4 Obtenção de informações sobre promoções
 
-Nas versões compatíveis da app, o wijot pode obter um ficheiro público de configuração enquanto o ecrã de compra está aberto para apresentar informações sobre promoções do Premium. Este pedido não inclui o conteúdo das notas, dados da conta Apple, histórico de compras nem identificadores de utilizador próprios da app.
+Nas versões compatíveis da app, o wijot pode obter um ficheiro público de configuração quando os utilizadores da versão gratuita abrem ou regressam à app, ou enquanto o ecrã de compra está aberto, para apresentar informações sobre promoções do Premium. Este pedido não inclui o conteúdo das notas, dados da conta Apple, histórico de compras nem identificadores de utilizador próprios da app. Para evitar repetir o aviso da mesma promoção, a app guarda no dispositivo o ID da campanha já apresentada. Este registo não é transmitido.
 
 ## 3. Finalidades de utilização
 
